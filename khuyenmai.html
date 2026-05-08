@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Khuyến mãi | Phạm Gia Bảo FastFood</title>
+  <link rel="stylesheet" href="khuyenmai.css" />
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <img src="unnamed__1_-removebg-preview.png" alt="Logo" class="logo">
+    <div>
+      <h1>Phạm Gia Bảo FastFood</h1>
+      <p>Ngon – Nhanh – Sạch – Tiện</p>
+    </div>
+  </div>
+
+  <nav class="nav">
+    <a href="spck.html">Trang chủ</a>
+    <a href="spck.html#menu">Thực đơn</a>
+    <a class="active" href="khuyenmai.html">Khuyến mãi</a>
+    <a href="cart.html" class="cart-pill">🛒 <span id="cartCount">0</span></a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <span class="tag">🔥 Ưu đãi siêu hot</span>
+    <h2>Siêu khuyến mãi cuối năm</h2>
+    <p>
+      Tổng hợp các combo ngon, rẻ và hấp dẫn nhất hôm nay.
+      Cập nhật nhanh, hiển thị đẹp, dễ xem trên điện thoại lẫn máy tính.
+    </p>
+    <div class="hero-actions">
+      <a href="spck.html#menu" class="btn btn-primary">Xem thực đơn</a>
+      <a href="spck.html" class="btn btn-light">Về trang chủ</a>
+    </div>
+  </div>
+
+  <div class="hero-banner">
+    <div class="badge">Giảm tới 50%</div>
+    <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1200&q=80" alt="Khuyến mãi FastFood">
+  </div>
+</section>
+
+<main class="container">
+  <section class="section-head">
+    <div>
+      <h3>Ưu đãi nổi bật</h3>
+      <p>Danh sách được tạo tự động bằng JS giống API.</p>
+    </div>
+    <input id="searchInput" type="text" placeholder="Tìm khuyến mãi... ví dụ: pizza, gà rán, combo" />
+  </section>
+
+  <div class="filters">
+    <button class="filter active" data-filter="all">Tất cả</button>
+    <button class="filter" data-filter="combo">Combo</button>
+    <button class="filter" data-filter="burger">Burger</button>
+    <button class="filter" data-filter="pizza">Pizza</button>
+    <button class="filter" data-filter="drink">Đồ uống</button>
+  </div>
+
+  <div id="promoGrid" class="promo-grid"></div>
+
+  <section class="note-card">
+    <h3>Ưu đãi trong ngày</h3>
+    <p>
+      Mua 2 phần bất kỳ tặng 1 nước ngọt. Đơn hàng combo sẽ được ưu tiên giao nhanh hơn.
+    </p>
+  </section>
+</main>
+
+<footer class="footer">
+  <p>📞 Hotline: 0123 456 789</p>
+  <p>📍 Hải Dương, Việt Nam</p>
+</footer>
+
+<script src="khuyenmai.js"></script>
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Phạm Gia Bảo FastFood</title>
+  <link rel="stylesheet" href="spck.css" />
+</head>
+<body>
+
+<header>
+  <nav class="nav-bar">
+    <div class="brand">
+      <img src="unnamed__1_-removebg-preview.png" class="logo-nav" alt="Logo">
+      <div class="brand-text">
+        <h1>Phạm Gia Bảo FastFood</h1>
+        <p>Ngon – Nhanh – Sạch – Tiện</p>
+      </div>
+    </div>
+
+    <div class="nav-links">
+      <a href="#menu">Trang chủ</a>
+      <!-- ✅ sửa ở đây -->
+      <a href="khuyenmai.html">Khuyến mãi</a>
+
+    </div>
+
+   <a href="cart.html" class="cart-pill">🛒 <span id="cartCount">0</span></a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-box">
+    <h2>FastFood ngon giòn, bán nhanh như gió</h2>
+    <p>
+      Cửa hàng đồ ăn nhanh của <b>Phạm Gia Bảo</b> phục vụ các món nóng giòn, thơm ngon mỗi ngày.
+      Chất lượng, tốc độ và vệ sinh luôn được đặt lên hàng đầu.
+    </p>
+    <div class="hero-actions">
+      <a href="#menu" class="btn btn-primary">Xem thực đơn</a>
+      <a href="#lienhe" class="btn btn-light">Liên hệ ngay</a>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><strong>15+</strong><span>Món ăn hấp dẫn</span></div>
+      <div class="stat"><strong>5★</strong><span>Chất lượng phục vụ</span></div>
+      <div class="stat"><strong>24/7</strong><span>Sẵn sàng đặt hàng</span></div>
+    </div>
+  </div>
+
+  <div class="hero-image">
+    <div class="badge">Món nổi bật hôm nay</div>
+    <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=900&q=80" alt="Món ăn">
+  </div>
+</section>
+
+<main class="container">
+  <section id="gioithieu">
+    <div class="section-title">
+      <div>
+        <h3>Giới thiệu</h3>
+        <p>Giao diện đẹp hơn, menu tự động render từ dữ liệu kiểu API.</p>
+      </div>
+    </div>
+    <p style="max-width:820px;line-height:1.7;color:#555;margin:0">
+      Đây là phiên bản nâng cấp của trang web cũ: bố cục rõ ràng hơn, nhìn chuyên nghiệp hơn,
+      có danh sách món ăn, ô tìm kiếm và giỏ hàng đếm số lượng.
+    </p>
+  </section>
+
+  <section id="menu">
+    <div class="section-title">
+      <div>
+        <h3>Thực đơn</h3>
+        <p>Nhập tên món để tìm nhanh.</p>
+      </div>
+    </div>
+
+    <div class="search-bar">
+      <input id="searchInput" type="text" placeholder="Tìm món ăn... ví dụ: gà rán, burger, khoai tây" />
+    </div>
+
+    <div id="loading" class="loading">Đang tải menu...</div>
+    <div id="menuGrid" class="menu-grid" style="display:none;"></div>
+  </section>
+
+  <section id="khuyenmai">
+    <div class="section-title">
+      <div>
+        <h3>Khuyến mãi</h3>
+        <p>Ưu đãi theo ngày, có thể đổi nội dung tùy ý.</p>
+      </div>
+    </div>
+    <div class="item" style="display:block;padding:18px">
+      <p style="margin:0 0 8px;font-size:18px;font-weight:700;color:#b10e12">Combo siêu tiết kiệm</p>
+      <p style="margin:0;color:#555;line-height:1.6">
+        Mua 2 phần gà rán tặng 1 ly nước ngọt. Áp dụng trong khung giờ trưa.
+      </p>
+    </div>
+  </section>
+</main>
+
+<footer id="lienhe" class="contact-section">
+  <h2>Liên hệ</h2>
+  <p>📞 Hotline: 0123 456 789</p>
+  <p>📧 Email: phamgiabao@website.com</p>
+  <p>📍 Địa chỉ: Hải Dương, Việt Nam</p>
+</footer>
+
+<script src="spck.js"></script>
+</body>
+</html>
